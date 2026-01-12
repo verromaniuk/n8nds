@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "additionalProperties": true
+    },
+
+    "modes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+
+    "variables": {
+      "type": "array",
+      "items": { "$ref": "./variable.intent.schema.json" }
+    },
+
+    "components": {
+      "type": "array",
+      "items": { "$ref": "./component.intent.schema.json" }
+    },
+
+    "frames": {
+      "type": "array",
+      "items": { "$ref": "./frame.intent.schema.json" }
+    }
+  }
+}

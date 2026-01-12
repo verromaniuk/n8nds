@@ -1,0 +1,43 @@
+{
+    "metadata": { "project": "Example" },
+    "modes": ["light", "dark"],
+    "variables": [
+      {
+        "name": "color.primary",
+        "type": "color",
+        "defaultMode": "light",
+        "modes": {
+          "light": "#0055FF",
+          "dark": "#88AAFF"
+        }
+      }
+    ],
+    "components": [
+      {
+        "name": "Button",
+        "structure": {
+          "layout": { "direction": "row" },
+          "slots": {
+            "label": { "type": "text" }
+          }
+        }
+      }
+    ],
+    "frames": [
+      {
+        "name": "Login",
+        "layout": "column",
+        "children": [
+          {
+            "component": "Button",
+            "intent": {
+              "style": {
+                "background": "var:color.primary"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  
